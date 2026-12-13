@@ -2,7 +2,8 @@
     config(
         materialized = 'table',
         database = 'HRMS_DEV',
-        schema = 'STG'
+        schema = 'STG',
+        tags = ['stg']
     )
 }}
 

@@ -11,8 +11,11 @@ sources:
       - name: RAW_REGIONS
       - name: RAW_JOBS
       - name: RAW_EMPLOYEES
-      - name: RAW_SALARY
+      - name: RAW_EMPLOYEE_COMPENSATION
       - name: RAW_DEPARTMENTS
+      - name: RAW_ATTENDANCE
+      - name: RAW_SKILL
+      - name: RAW_LEAVE_REQUEST
 
 
         
