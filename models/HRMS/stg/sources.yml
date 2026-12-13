@@ -1,0 +1,21 @@
+
+sources:
+  - name: RAW
+    database: HRMS_DEV
+    schema: RAW
+    description: "source information"
+
+    tables:
+      - name: RAW_LOCATIONS
+      - name: RAW_COUNTRIES
+      - name: RAW_REGIONS
+      - name: RAW_JOBS
+      - name: RAW_EMPLOYEES
+      - name: RAW_EMPLOYEE_COMPENSATION
+      - name: RAW_DEPARTMENTS
+      - name: RAW_ATTENDANCE
+      - name: RAW_SKILL
+      - name: RAW_LEAVE_REQUEST
+
+
+        
